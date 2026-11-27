@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmad Huzaefa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700;6..96,800&family=Dancing+Script:wght@400;600&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader Telemetri -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <span class="mono-tag">PORTFOLIO IN COMING</span>
+      <div class="preloader-counter" id="preloader-counter">000%</div>
+      <div class="preloader-bar"><div class="preloader-fill" id="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Kursor Kustom & Indikator Progres Scroll -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Navigasi Minimalis -->
+  <header class="navbar" id="navbar">
+    <div class="nav-left">
+      <a href="#hero" class="nav-brand">A<span class="accent">H</span></a>
+      <div class="telemetry-badge">
+        <span class="status-dot"></span>
+        <span>STATUS: ONLINE | DURI, RIAU, ID</span>
+      </div>
+    </div>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav class="nav-drawer" id="nav-links">
+      <div class="nav-drawer-header">
+        <span class="mono-tag">MENU</span>
+      </div>
+      <div class="nav-drawer-list">
+        <a href="#about" class="nav-item"><span class="nav-num">01</span> About</a>
+        <a href="#education" class="nav-item"><span class="nav-num">02</span> Education</a>
+        <a href="#skills" class="nav-item"><span class="nav-num">03</span> Skills</a>
+        <a href="#experience" class="nav-item"><span class="nav-num">04</span> Experience</a>
+        <a href="#organization" class="nav-item"><span class="nav-num">05</span> Organization</a>
+        <a href="#project" class="nav-item"><span class="nav-num">06</span> Project</a>
+        <a href="#certificate" class="nav-item"><span class="nav-num">07</span> Certificate</a>
+        <a href="#cv" class="nav-item"><span class="nav-num">08</span> CV</a>
+        <a href="#contact" class="nav-item nav-cta"><span class="nav-num">09</span> Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Cover Full Screen -->
+    <section id="hero" class="hero-scroll-track">
+      <div class="hero-sticky-stage" id="hero-stage">
+        <!-- Kanvas Animasi Sirkuit Gelombang -->
+        <canvas id="telemetry-bg-canvas" class="telemetry-bg-canvas"></canvas>
+
+        <!-- Wadah Foto Full Cover -->
+        <div class="hero-image-area" id="photo-reveal-box">
+          <svg
+            id="portrait-svg"
+            class="portrait-svg"
+            viewBox="0 0 1000 1100"
+            preserveAspectRatio="xMidYMax meet"
+            aria-label="Interactive Profile Portrait"
+          >
+            <defs>
+              <!-- Filter Cairan Organik -->
+              <filter id="liquid-goo" x="-25%" y="-25%" width="150%" height="150%">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="20" result="blur" />
+                <feColorMatrix
+                  in="blur"
+                  mode="matrix"
+                  values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -9"
+                  result="goo"
+                />
+              </filter>
+
+              <!-- Masking Orbit Otomatis & Mengikuti Kursor -->
+              <mask id="second-photo-mask">
+                <rect x="0" y="0" width="1000" height="1100" fill="black" />
+                <g filter="url(#liquid-goo)">
+                  <circle id="mask-blob-0" cx="500" cy="360" r="105" fill="white" />
+                  <circle id="mask-blob-1" cx="620" cy="480" r="85" fill="white" />
+                  <circle id="mask-blob-2" cx="420" cy="540" r="95" fill="white" />
+                  <circle id="mask-blob-3" cx="560" cy="310" r="70" fill="white" />
+                  <circle id="mask-blob-4" cx="380" cy="410" r="75" fill="white" />
+                  <circle id="mask-blob-5" cx="500" cy="610" r="90" fill="white" />
+                </g>
+              </mask>
+            </defs>
+
+            <!-- Foto Pertama: Lapisan Utama -->
+            <image
+              href="foto-pertama.png"
+              x="0"
+              y="0"
+              width="1000"
+              height="1100"
+              preserveAspectRatio="xMidYMax meet"
+            />
+
+            <!-- Foto Kedua: Lapisan Layer -->
+            <image
+              id="second-photo-layer"
+              href="foto-kedua.png"
+              x="0"
+              y="0"
+              width="1000"
+              height="1100"
+              preserveAspectRatio="xMidYMax meet"
+              mask="url(#second-photo-mask)"
+            />
+          </svg>
+
+          <!-- Cincin Target Kursor -->
+          <div class="ui-ring" id="ui-ring">
+            <span class="ring-dot"></span>
+          </div>
+        </div>
+
+        <!-- Tulisan Tegak Bersambung Posisi Tetap di Tengah antara Foto dan Marquee -->
+        <div
+          class="hero-border-caption"
+          id="hero-border-caption"
+          aria-label="Ready to make a valuable contribution to your company"
+        >
+          <svg class="handwriting-svg" viewBox="0 0 960 95" role="img" aria-hidden="true">
+            <text x="50%" y="62" text-anchor="middle" class="cursive-stroke-text">
+              Ready to make a valuable contribution to your company
+            </text>
+            <text x="50%" y="62" text-anchor="middle" class="cursive-fill-text">
+              Ready to make a valuable contribution to your company
+            </text>
+          </svg>
+        </div>
+
+        <!-- Overlay Teks Cover Satu Warna & Bold -->
+        <div class="hero-overlay-content">
+          <div class="container hero-overlay-inner">
+            <h1 class="hero-title reveal-up">
+              Ahmad Huzaefa
+            </h1>
+
+            <p class="hero-subtitle reveal-up">
+              ELECTRICAL | NETWORK | IOT ENGINEER | AI ENTHUSIAST
+            </p>
+          </div>
+        </div>
+
+        <!-- Kinetic Ticker Tape: Muncul saat Digulir ke Bawah -->
+        <div class="marquee-wrapper" id="hero-marquee">
+          <div class="marquee-track">
+            <span>INTERNET OF THINGS &bull; SCADA &bull; INFORMATION AND COMMUNICATIONS TECHNOLOGY &bull; AUTOMATION &amp; MAINTENANCE &bull; HIGH &amp; LOW VOLTAGE &amp; RF SIGNAL &bull; CISCO &amp; MQTT &bull; </span>
+            <span>INTERNET OF THINGS &bull; SCADA &bull; INFORMATION AND COMMUNICATIONS TECHNOLOGY &bull; AUTOMATION &amp; MAINTENANCE &bull; HIGH &amp; LOW VOLTAGE &amp; RF SIGNAL &bull; CISCO &amp; MQTT &bull; </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Konten Lanjutan yang Menggulir di Atas Cover -->
+    <div class="main-sections">
+      <!-- 01. About -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <h2 class="section-title">ABOUT ME</h2>
+          </div>
+
+          <div class="bento-card spotlight-card reveal-up">
+            <span class="card-label">01 / PROFILE PREVIEW</span>
+            <h3>Telecommunications &amp; IoT Engineer</h3>
+            <p class="card-desc">
+              A fresh graduate in Telecommunications Electronics Engineering with strong interests in electrical systems, networking, the Internet of Things (IoT), and Artificial Intelligence (AI). Experienced in automation and maintenance across ICT and SCADA operations in the oil and gas industry, with a strong passion to continuously grow and innovate in networking, IoT, and AI.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. Education -->
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <h2 class="section-title">ACADEMIC BACKGROUND</h2>
+          </div>
+          <div class="timeline-list">
+            <div class="bento-card spotlight-card timeline-card reveal-up">
+              <div class="timeline-meta">
+                <span class="accent-pill">2022 — 2026</span>
+                <span class="mono-tag">PEKANBARU, RIAU</span>
+              </div>
+              <h3>Politeknik Caltex Riau</h3>
+              <p class="role-title">D-IV Graduate in Telecommunications Electronics Engineering &mdash; GPA: 3.65 (Cum Laude)</p>
+              <p class="card-label">SCHOLARSHIP // RIAU PROVINCIAL GOVERNMENT MERIT SCHOLARSHIP RECIPIENT (2023 — 2026)</p>
+              <p class="card-desc">
+                Telecommunications Electronics Engineering graduate with a GPA of 3.65 and recipient of the Riau Provincial Government Merit Scholarship (2023–2026), equipped with theoretical and practical knowledge in IoT, Fiber Optic systems, RF Drive Testing, Embedded Systems, Basic PLC, Microstrip Antenna design, Cisco networking, and EMC (Electromagnetic Compatibility) fundamentals.
+              </p>
+              <div class="tag-cloud">
+                <span class="skill-tag">Merit Scholarship (2023–2026)</span>
+                <span class="skill-tag">IoT</span>
+                <span class="skill-tag">Fiber Optic</span>
+                <span class="skill-tag">Drive Test</span>
+                <span class="skill-tag">Embedded Systems</span>
+                <span class="skill-tag">Basic PLC</span>
+                <span class="skill-tag">Microstrip Antenna</span>
+                <span class="skill-tag">Cisco</span>
+                <span class="skill-tag">EMC Knowledge</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <h2 class="section-title">SKILLS &amp; COMPETENCIES</h2>
+          </div>
+
+          <div class="bento-grid two-col">
+            <!-- Soft Skills -->
+            <div class="bento-card spotlight-card reveal-up">
+              <span class="card-label">01 / INTERPERSONAL &amp; PROFESSIONAL</span>
+              <h3>Soft Skills</h3>
+              <div class="tag-cloud">
+                <span class="skill-tag">Leadership</span>
+                <span class="skill-tag">Problem Solving</span>
+                <span class="skill-tag">Critical Thinking</span>
+                <span class="skill-tag">Time Management</span>
+                <span class="skill-tag">Teamwork</span>
+                <span class="skill-tag">Adaptability</span>
+                <span class="skill-tag">Effective Communication</span>
+              </div>
+            </div>
+
+            <!-- Hard Skills -->
+            <div class="bento-card spotlight-card reveal-up">
+              <span class="card-label">02 / TECHNICAL PROFICIENCY</span>
+              <h3>Hard Skills</h3>
+              <div class="tag-cloud">
+                <span class="skill-tag">IoT</span>
+                <span class="skill-tag">Automation &amp; Maintenance</span>
+                <span class="skill-tag">Basic PLC</span>
+                <span class="skill-tag">Drive Test</span>
+                <span class="skill-tag">Microstrip Antenna</span>
+                <span class="skill-tag">Fiber Optic</span>
+                <span class="skill-tag">Cisco</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="bento-card spotlight-card tools-card reveal-up">
+            <span class="card-label">03 / SOFTWARE &amp; PLATFORMS</span>
+            <h3>Tools</h3>
+            <div class="tools-grid">
+              <!-- Microsoft Office Word -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="6" y="2" width="15" height="5" rx="1" fill="#41A5EE" />
+                  <rect x="6" y="7" width="15" height="5" fill="#2B7CD3" />
+                  <rect x="6" y="12" width="15" height="5" fill="#185ABD" />
+                  <path d="M6 17H21V21C21 21.55 20.55 22 20 22H7C6.45 22 6 21.55 6 21V17Z" fill="#103F91" />
+                  <rect x="2" y="6" width="12" height="12" rx="2" fill="#185ABD" />
+                  <path d="M4.6 9.2H5.9L6.8 13.1L7.8 9.2H8.9L9.9 13.1L10.8 9.2H12.1L10.5 15H9.3L8.35 11.3L7.4 15H6.2L4.6 9.2Z" fill="#FFFFFF" />
+                </svg>
+                <span>Microsoft Office Word</span>
+              </span>
+
+              <!-- Microsoft Office Excel -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="6" y="2" width="15" height="5" rx="1" fill="#33C481" />
+                  <rect x="6" y="7" width="15" height="5" fill="#21A366" />
+                  <rect x="6" y="12" width="15" height="5" fill="#107C41" />
+                  <path d="M6 17H21V21C21 21.55 20.55 22 20 22H7C6.45 22 6 21.55 6 21V17Z" fill="#185C37" />
+                  <rect x="2" y="6" width="12" height="12" rx="2" fill="#107C41" />
+                  <path d="M5.3 9.2H6.8L8 11.2L9.2 9.2H10.7L8.8 12L10.8 14.8H9.3L8 12.8L6.7 14.8H5.2L7.2 12L5.3 9.2Z" fill="#FFFFFF" />
+                </svg>
+                <span>Microsoft Office Excel</span>
+              </span>
+
+              <!-- Microsoft Office PowerPoint -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="13" cy="12" r="9" fill="#D24726" />
+                  <path d="M13 3A9 9 0 0 1 22 12H13V3Z" fill="#FF8F6B" />
+                  <path d="M13 3A9 9 0 0 0 4 12H13V3Z" fill="#ED6C47" />
+                  <rect x="2" y="6" width="12" height="12" rx="2" fill="#C43E1C" />
+                  <path d="M5.8 9.1H8.4C9.8 9.1 10.6 9.8 10.6 11C10.6 12.2 9.8 12.9 8.4 12.9H7.2V14.9H5.8V9.1ZM7.2 11.8H8.3C9 11.8 9.3 11.5 9.3 11C9.3 10.5 9 10.2 8.3 10.2H7.2V11.8Z" fill="#FFFFFF" />
+                </svg>
+                <span>Microsoft Office PowerPoint</span>
+              </span>
+
+              <!-- Arduino IDE -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="5" fill="#00979D" />
+                  <path d="M7.6 15.2C5.7 15.2 4.3 13.8 4.3 12C4.3 10.2 5.7 8.8 7.6 8.8C9.6 8.8 10.9 10.6 12 12C13.1 13.4 14.4 15.2 16.4 15.2C18.3 15.2 19.7 13.8 19.7 12C19.7 10.2 18.3 8.8 16.4 8.8C14.4 8.8 13.1 10.6 12 12C10.9 13.4 9.6 15.2 7.6 15.2Z" fill="none" stroke="#FFFFFF" stroke-width="1.85" stroke-linecap="round" />
+                  <path d="M6.4 12H8.8M15.2 12H17.6M16.4 10.8V13.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                <span>Arduino IDE</span>
+              </span>
+
+              <!-- Visual Studio Code -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M17.5 2.5L21.5 4.4V19.6L17.5 21.5L9.2 13.8L4.3 17.5L2.5 16.4L7.2 12L2.5 7.6L4.3 6.5L9.2 10.2L17.5 2.5Z" fill="#007ACC" />
+                  <path d="M17.5 2.5L21.5 4.4V19.6L17.5 21.5V2.5Z" fill="#24ABF2" />
+                  <path d="M17.5 2.5L9.2 10.2L11.5 12L17.5 7.4V2.5Z" fill="#1F9CF0" />
+                  <path d="M17.5 21.5L9.2 13.8L11.5 12L17.5 16.6V21.5Z" fill="#0065A9" />
+                </svg>
+                <span>Visual Studio Code</span>
+              </span>
+
+              <!-- Canva -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="canvaGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#00C4CC" />
+                      <stop offset="55%" stop-color="#3B7DDD" />
+                      <stop offset="100%" stop-color="#7D2AE8" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="12" cy="12" r="10" fill="url(#canvaGrad)" />
+                  <path d="M15.6 9.3C15.1 8.4 14.1 7.8 12.8 7.8C10.2 7.8 8.3 10.1 8.3 12.7C8.3 14.8 9.6 16.2 11.6 16.2C13.3 16.2 14.8 15.1 15.6 13.7" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" />
+                </svg>
+                <span>Canva</span>
+              </span>
+
+              <!-- CapCut -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" fill="#F4F4F6" />
+                  <path d="M6.2 8.2L17.8 15.8M17.8 8.2L6.2 15.8" stroke="#111113" stroke-width="2.1" stroke-linecap="round" />
+                  <path d="M6.2 8.2V10.6M17.8 8.2V10.6M6.2 15.8V13.4M17.8 15.8V13.4" stroke="#111113" stroke-width="2.1" stroke-linecap="round" />
+                </svg>
+                <span>CapCut</span>
+              </span>
+
+              <!-- Google Apps Script -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3C7.03 3 3 7.03 3 12C3 16.97 7.03 21 12 21C15.4 21 18.36 19.11 19.88 16.33L16.75 14.6C15.82 16.32 14.04 17.5 12 17.5C8.96 17.5 6.5 15.04 6.5 12C6.5 8.96 8.96 6.5 12 6.5C13.85 6.5 15.48 7.42 16.47 8.82L13.8 11.5H21V4.3L18.92 6.38C17.28 4.31 14.79 3 12 3Z" fill="#4285F4" />
+                  <path d="M13.8 11.5H21V4.3L18.92 6.38L13.8 11.5Z" fill="#1A73E8" />
+                </svg>
+                <span>Google Apps Script</span>
+              </span>
+
+              <!-- Google Spreadsheets -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 2H14.5L19 6.5V20C19 21.1 18.1 22 17 22H6C4.9 22 4 21.1 4 20V4C4 2.9 4.9 2 6 2Z" fill="#0F9D58" />
+                  <path d="M14.5 2V6.5H19L14.5 2Z" fill="#87CEAC" />
+                  <rect x="7" y="10.5" width="9" height="7" rx="0.8" fill="none" stroke="#FFFFFF" stroke-width="1.4" />
+                  <path d="M7 14H16M11.2 10.5V17.5" stroke="#FFFFFF" stroke-width="1.4" />
+                </svg>
+                <span>Google Spreadsheets</span>
+              </span>
+
+              <!-- Cisco -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2.2" y="12.5" width="1.6" height="3.2" rx="0.8" fill="#049FD9" />
+                  <rect x="5" y="9.8" width="1.6" height="5.9" rx="0.8" fill="#049FD9" />
+                  <rect x="7.8" y="6.2" width="1.6" height="9.5" rx="0.8" fill="#049FD9" />
+                  <rect x="10.6" y="9.8" width="1.6" height="5.9" rx="0.8" fill="#049FD9" />
+                  <rect x="13.4" y="12.5" width="1.6" height="3.2" rx="0.8" fill="#049FD9" />
+                  <rect x="16.2" y="9.8" width="1.6" height="5.9" rx="0.8" fill="#049FD9" />
+                  <rect x="19" y="6.2" width="1.6" height="9.5" rx="0.8" fill="#049FD9" />
+                  <rect x="21.2" y="11.2" width="1.4" height="4.5" rx="0.7" fill="#049FD9" />
+                  <path d="M2 18.2C5.2 16.8 8.3 16.8 11.5 18.2C14.7 19.6 17.8 19.6 22 17.8" fill="none" stroke="#049FD9" stroke-width="1.7" stroke-linecap="round" />
+                </svg>
+                <span>Cisco</span>
+              </span>
+
+              <!-- MIT App Inventor -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" fill="#F39C12" />
+                  <path d="M8.5 7.2L7 5.2M15.5 7.2L17 5.2" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M7.2 11.5C7.2 8.8 9.3 6.8 12 6.8C14.7 6.8 16.8 8.8 16.8 11.5H7.2Z" fill="#8BC34A" />
+                  <circle cx="10.1" cy="9.4" r="0.9" fill="#FFFFFF" />
+                  <circle cx="13.9" cy="9.4" r="0.9" fill="#FFFFFF" />
+                  <rect x="7.2" y="12.3" width="9.6" height="5.4" rx="1.4" fill="#8BC34A" />
+                </svg>
+                <span>MIT App Inventor</span>
+              </span>
+
+              <!-- Gemini AI -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="geminiGrad" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#4285F4" />
+                      <stop offset="50%" stop-color="#9B72CB" />
+                      <stop offset="100%" stop-color="#D96570" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M12 2C12 7.8 16.2 12 22 12C16.2 12 12 16.2 12 22C12 16.2 7.8 12 2 12C7.8 12 12 7.8 12 2Z" fill="url(#geminiGrad)" />
+                </svg>
+                <span>Gemini AI</span>
+              </span>
+
+              <!-- Claude AI -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <g stroke="#D97757" stroke-width="2.1" stroke-linecap="round">
+                    <line x1="12" y1="2.5" x2="12" y2="21.5" />
+                    <line x1="2.5" y1="12" x2="21.5" y2="12" />
+                    <line x1="5.2" y1="5.2" x2="18.8" y2="18.8" />
+                    <line x1="18.8" y1="5.2" x2="5.2" y2="18.8" />
+                    <line x1="8.3" y1="3.2" x2="15.7" y2="20.8" />
+                    <line x1="20.8" y1="8.3" x2="3.2" y2="15.7" />
+                  </g>
+                </svg>
+                <span>Claude AI</span>
+              </span>
+
+              <!-- ChatGPT -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" fill="#10A37F" />
+                  <path d="M12 6.3C10.5 6.3 9.3 7.3 9.1 8.7C7.8 9 6.9 10.1 6.9 11.5C6.9 12.6 7.5 13.6 8.4 14.1C8.3 15.5 9.2 16.8 10.6 17.2C11.7 17.5 12.8 17.2 13.6 16.4C14.9 16.7 16.2 15.9 16.6 14.6C17 13.5 16.7 12.3 15.9 11.5C16.3 10.2 15.7 8.8 14.4 8.2C13.7 6.9 12.9 6.3 12 6.3Z" fill="none" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" />
+                  <polygon points="12,9.7 14,10.85 14,13.15 12,14.3 10,13.15 10,10.85" fill="none" stroke="#FFFFFF" stroke-width="1.35" />
+                  <path d="M12 9.7V6.6M14 10.85L16.4 9.5M14 13.15L16.3 14.5M12 14.3V17.2M10 13.15L7.7 14.5M10 10.85L7.6 9.5" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" />
+                </svg>
+                <span>ChatGPT</span>
+              </span>
+
+              <!-- GitHub -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#F4F4F6" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.24C2 16.77 4.87 20.61 8.84 21.96C9.34 22.05 9.52 21.74 9.52 21.47C9.52 21.23 9.51 20.43 9.51 19.58C6.73 20.2 6.14 18.37 6.14 18.37C5.68 17.19 5.03 16.88 5.03 16.88C4.12 16.25 5.1 16.26 5.1 16.26C6.1 16.33 6.63 17.32 6.63 17.32C7.52 18.88 8.97 18.43 9.54 18.17C9.63 17.51 9.89 17.06 10.17 16.8C7.95 16.54 5.62 15.67 5.62 11.75C5.62 10.63 6.01 9.72 6.65 9.01C6.55 8.75 6.2 7.71 6.75 6.3C6.75 6.3 7.59 6.02 9.5 7.34C10.3 7.11 11.15 7 12 7C12.85 7 13.7 7.11 14.5 7.34C16.41 6.02 17.25 6.3 17.25 6.3C17.8 7.71 17.45 8.75 17.35 9.01C17.99 9.72 18.38 10.63 18.38 11.75C18.38 15.68 16.04 16.54 13.81 16.79C14.17 17.11 14.49 17.73 14.49 18.69C14.49 20.06 14.48 21.17 14.48 21.47C14.48 21.74 14.66 22.06 15.17 21.96C19.14 20.61 22 16.77 22 12.24C22 6.58 17.52 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </span>
+
+              <!-- Proteus -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="4.5" fill="#0D47A1" />
+                  <rect x="6.5" y="6.5" width="11" height="11" rx="1.8" fill="#1E88E5" stroke="#90CAF9" stroke-width="1.2" />
+                  <path d="M9 4V6.5M12 4V6.5M15 4V6.5M9 17.5V20M12 17.5V20M15 17.5V20M4 9H6.5M4 12H6.5M4 15H6.5M17.5 9H20M17.5 12H20M17.5 15H20" stroke="#FFD54F" stroke-width="1.4" stroke-linecap="round" />
+                  <path d="M8.5 13.5L10.5 10L12.5 14L14.5 9.5L15.8 12" fill="none" stroke="#FF5252" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Proteus</span>
+              </span>
+
+              <!-- EasyEDA -->
+              <span class="tool-badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" fill="#1976D2" />
+                  <path d="M7.5 16.5H16.8C18.5 16.5 19.8 15.2 19.8 13.6C19.8 12.1 18.7 10.9 17.2 10.7C16.7 8.4 14.7 6.8 12.2 6.8C9.8 6.8 7.8 8.4 7.3 10.7C5.5 10.9 4.2 12.2 4.2 13.8C4.2 15.3 5.6 16.5 7.5 16.5Z" fill="#42A5F5" />
+                  <circle cx="9.2" cy="13.2" r="1.3" fill="#FFFFFF" />
+                  <circle cx="14.8" cy="11.8" r="1.3" fill="#FFFFFF" />
+                  <path d="M10.4 12.8L13.6 12.1" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+                <span>EasyEDA</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. Experience -->
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-header section-header-row reveal-up">
+            <div>
+              <h2 class="section-title">WORK EXPERIENCE</h2>
+            </div>
+            <a href="experience.html" class="btn-secondary magnetic">EXPERIENCE DETAILS &rarr;</a>
+          </div>
+
+          <div class="bento-grid two-col">
+            <!-- EXP 01 -->
+            <article class="bento-card spotlight-card project-card reveal-up">
+              <div class="project-top">
+                <span class="accent-pill">ICT DIVISION</span>
+                <span class="mono-tag">PERTAMINA HULU ROKAN AREA</span>
+              </div>
+              <h3>PT Sigma Cipta Utama</h3>
+              <p class="role-title">Information and Communication Technology (ICT) Division</p>
+              <p class="card-desc">
+                Supported GSM SCADA-based remote telemetry systems using Rod Pump Controllers and Teltonika gateways, alongside compiling office HSE (K3) documentation.
+              </p>
+              <div class="project-footer">
+                <div class="project-tech">
+                  <span>ICT Division</span>
+                  <span>SCADA GSM</span>
+                  <span>HSE / K3</span>
+                </div>
+                <a href="experience.html#exp-01" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+              </div>
+            </article>
+
+            <!-- EXP 02 -->
+            <article class="bento-card spotlight-card project-card reveal-up">
+              <div class="project-top">
+                <span class="accent-pill">SCADA DIVISION</span>
+                <span class="mono-tag">PERTAMINA HULU ROKAN AREA</span>
+              </div>
+              <h3>PT Mobilkom Telekomindo</h3>
+              <p class="role-title">SCADA Division — Field Telemetry &amp; HSE Documentation</p>
+              <p class="card-desc">
+                Installed Remote Terminal Units (RTU) using MDS 04 radio devices, conducted field RTU troubleshooting across the Pertamina Hulu Rokan work area, and compiled office HSE (K3) records.
+              </p>
+              <div class="project-footer">
+                <div class="project-tech">
+                  <span>RTU &amp; MDS 04 Radio</span>
+                  <span>SCADA Field</span>
+                  <span>HSE / K3</span>
+                </div>
+                <a href="experience.html#exp-02" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. Organization -->
+      <section id="organization" class="section">
+        <div class="container">
+          <div class="section-header section-header-row reveal-up">
+            <div>
+              <h2 class="section-title">ORGANIZATIONAL EXPERIENCE</h2>
+            </div>
+            <a href="organization.html" class="btn-secondary magnetic">ORGANIZATION DETAILS &rarr;</a>
+          </div>
+
+          <div class="bento-grid two-col">
+            <!-- ORG 01 -->
+            <article class="bento-card spotlight-card project-card reveal-up">
+              <div class="project-top">
+                <span class="accent-pill">2023 — 2025</span>
+                <span class="mono-tag">STUDENT ASSOCIATION</span>
+              </div>
+              <h3>Association of Electronics Telecommunication</h3>
+              <p class="role-title">Event Chairperson &amp; Publication, Decoration, and Documentation Committee</p>
+              <p class="card-desc">
+                Served multiple times on the Publication, Decoration, and Documentation (PDD) committee for association programs and led as Head of Committee for the Batch Thanksgiving Event.
+              </p>
+              <div class="project-footer">
+                <div class="project-tech">
+                  <span>Head of Committee</span>
+                  <span>PDD Division</span>
+                  <span>Event Management</span>
+                </div>
+                <a href="organization.html#org-01" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+              </div>
+            </article>
+
+            <!-- ORG 02 -->
+            <article class="bento-card spotlight-card project-card reveal-up">
+              <div class="project-top">
+                <span class="accent-pill">2023 — 2024</span>
+                <span class="mono-tag">STUDENT ACTIVITY UNIT</span>
+              </div>
+              <h3>Unit Kegiatan Mahasiswa Islam Politeknik Caltex Riau</h3>
+              <p class="role-title">Media Center — Publication, Decoration, and Documentation (PDD)</p>
+              <p class="card-desc">
+                Served in the Media Center division, actively participating multiple times in the Publication, Decoration, and Documentation (PDD) committee across various unit events.
+              </p>
+              <div class="project-footer">
+                <div class="project-tech">
+                  <span>Media Center</span>
+                  <span>Publication &amp; Decoration</span>
+                  <span>Documentation</span>
+                </div>
+                <a href="organization.html#org-02" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. Project -->
+      <section id="project" class="section">
+        <div class="container">
+          <div class="section-header section-header-row reveal-up">
+            <div>
+              <h2 class="section-title">PROJECTS</h2>
+            </div>
+
+            <div class="project-header-actions">
+              <div class="project-carousel-controls" aria-label="Project Slider Controls">
+                <span id="project-slide-status" class="mono-tag project-slide-status">01 — 03 / 09</span>
+                <button
+                  type="button"
+                  id="project-prev-btn"
+                  class="carousel-nav-btn"
+                  aria-label="Previous Projects"
+                >
+                  &larr;
+                </button>
+                <button
+                  type="button"
+                  id="project-next-btn"
+                  class="carousel-nav-btn"
+                  aria-label="Next Projects"
+                >
+                  &rarr;
+                </button>
+              </div>
+              <a href="projects.html" class="btn-secondary magnetic">ALL PROJECTS &rarr;</a>
+            </div>
+          </div>
+
+          <div class="project-slider-viewport reveal-up">
+            <div class="project-slider-track" id="project-slider-track">
+              <!-- PRJ // 01 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 01</span>
+                  <span class="accent-pill">RF &amp; SIMULATION</span>
+                </div>
+                <h3>Pathloss Simulation and Modeling in MATLAB GUI</h3>
+                <p class="card-desc">
+                  Interactive MATLAB GUI application to model and simulate RF propagation attenuation across wireless links using FSPL, Okumura-Hata, and COST-231 pathloss models.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>MATLAB GUI</span>
+                    <span>RF Propagation</span>
+                    <span>Pathloss Model</span>
+                  </div>
+                  <a href="projects.html#prj-01" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- PRJ // 02 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 02</span>
+                  <span class="accent-pill">ANTENNA &amp; RF</span>
+                </div>
+                <h3>Antenna Design and Optimization</h3>
+                <p class="card-desc">
+                  Electromagnetic design and parametric optimization of a 2x1 rectangular microstrip patch antenna array operating at 2.8 GHz for directional gain and impedance matching.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>2x1 Rectangular</span>
+                    <span>2.8 GHz</span>
+                    <span>RF Simulation</span>
+                  </div>
+                  <a href="projects.html#prj-02" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- PRJ // 03 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 03</span>
+                  <span class="accent-pill">ANALOG ELECTRONICS</span>
+                </div>
+                <h3>Fire Extinguisher Prototype Using IC NE555</h3>
+                <p class="card-desc">
+                  Automated fire suppression prototype driven by an analog IC NE555 timer circuit, an infrared flame sensor, and an audible buzzer warning indicator.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>IC NE555</span>
+                    <span>Flame Sensor</span>
+                    <span>Buzzer</span>
+                  </div>
+                  <a href="projects.html#prj-03" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- PRJ // 04 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 04</span>
+                  <span class="accent-pill">SAFETY &amp; SENSOR</span>
+                </div>
+                <h3>Gas Leak Detector</h3>
+                <p class="card-desc">
+                  Early-warning gas leakage detector utilizing an MQ-2 gas sensor and calibrated threshold comparator circuit with audio-visual alarms for LPG and combustible gases.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>MQ-2 Sensor</span>
+                    <span>Signal Conditioning</span>
+                    <span>Safety Alarm</span>
+                  </div>
+                  <a href="projects.html#prj-04" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- PRJ // 05 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 05</span>
+                  <span class="accent-pill">BROADCAST &amp; REGULATION</span>
+                </div>
+                <h3>Telecommunication Standard and Regulations Project at Trans TV</h3>
+                <p class="card-desc">
+                  Industrial study visit to Trans TV examining national broadcasting regulations, frequency licensing, and broadcast antenna coverage distance across service zones.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>Broadcast Regulation</span>
+                    <span>Antenna Coverage</span>
+                    <span>Trans TV</span>
+                  </div>
+                  <a href="projects.html#prj-05" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- PRJ // 06 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 06</span>
+                  <span class="accent-pill">HARDWARE FABRICATION</span>
+                </div>
+                <h3>Power Supply Circuit Design and Fabrication</h3>
+                <p class="card-desc">
+                  End-to-end schematic capture, single-layer PCB etching, soldering, and load regulation testing of a linear regulated DC power supply unit.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>PCB Fabrication</span>
+                    <span>Voltage Regulator</span>
+                    <span>AC-DC Power</span>
+                  </div>
+                  <a href="projects.html#prj-06" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- PRJ // 07 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 07</span>
+                  <span class="accent-pill">ROBOTICS &amp; CONTROL</span>
+                </div>
+                <h3>Line Tracking Robot</h3>
+                <p class="card-desc">
+                  Autonomous line-following mobile robot built with an integrated circuit (IC) control stage and LDR light sensors as primary track-detection elements.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>IC Control</span>
+                    <span>LDR Sensor</span>
+                    <span>Robotics</span>
+                  </div>
+                  <a href="projects.html#prj-07" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- PRJ // 08 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 08</span>
+                  <span class="accent-pill">AGRI-TECH IOT</span>
+                </div>
+                <h3>Internet of Things (IoT) Based Oil Palm Fruit Mass Measurement Tool</h3>
+                <p class="card-desc">
+                  Digital oil palm fruit weighing system using a 300 kg load cell, HX711, ESP32, Google Apps Script cloud logging, and a custom MIT App Inventor Android app.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>300 kg Load Cell</span>
+                    <span>Google Apps Script</span>
+                    <span>MIT App Inventor</span>
+                  </div>
+                  <a href="projects.html#prj-08" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- PRJ // 09 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="mono-tag">PRJ // 09</span>
+                  <span class="accent-pill">OPTICAL &amp; TELECOM NETWORK</span>
+                </div>
+                <h3>Design of New eNodeB Fiber Optic Transport to Overcome Blankspot on Okura Village, Riau</h3>
+                <p class="card-desc">
+                  Network simulation and optical backhaul design for installing a new 4G LTE eNodeB base station to eliminate cellular blankspots in Okura Village, Riau.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>eNodeB Simulation</span>
+                    <span>Fiber Optic</span>
+                    <span>Okura Village, Riau</span>
+                  </div>
+                  <a href="projects.html#prj-09" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. Certificate -->
+      <section id="certificate" class="section">
+        <div class="container">
+          <div class="section-header section-header-row reveal-up">
+            <div>
+              <h2 class="section-title">CERTIFICATIONS &amp; LICENSES</h2>
+            </div>
+
+            <div class="project-header-actions">
+              <div class="project-carousel-controls" aria-label="Certificate Slider Controls">
+                <span id="cert-slide-status" class="mono-tag project-slide-status">01 — 03 / 05</span>
+                <button
+                  type="button"
+                  id="cert-prev-btn"
+                  class="carousel-nav-btn"
+                  aria-label="Previous Certificates"
+                >
+                  &larr;
+                </button>
+                <button
+                  type="button"
+                  id="cert-next-btn"
+                  class="carousel-nav-btn"
+                  aria-label="Next Certificates"
+                >
+                  &rarr;
+                </button>
+              </div>
+              <a href="certificate.html" class="btn-secondary magnetic">CERTIFICATE DETAILS &rarr;</a>
+            </div>
+          </div>
+
+          <div class="project-slider-viewport reveal-up">
+            <div class="project-slider-track" id="cert-slider-track">
+              <!-- CERT 01 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="accent-pill">NETWORKING</span>
+                  <span class="mono-tag">2026</span>
+                </div>
+                <h3>CCNA: Introduction to Networks</h3>
+                <p class="card-desc">
+                  Cisco Networking Academy certification covering OSI and TCP/IP network models, IPv4/IPv6 subnetting, Ethernet fundamentals, and basic Cisco IOS router and switch configuration.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>Cisco</span>
+                    <span>IPv4 / IPv6</span>
+                    <span>Cisco IOS</span>
+                  </div>
+                  <a href="certificate.html#cert-01" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- CERT 02 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="accent-pill">LANGUAGE</span>
+                  <span class="mono-tag">2026</span>
+                </div>
+                <h3>TOEIC Listening &amp; Reading Certification</h3>
+                <p class="card-desc">
+                  Internationally recognized English proficiency credential validating listening comprehension and technical reading skills for professional workplaces.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>TOEIC</span>
+                    <span>Listening &amp; Reading</span>
+                    <span>English</span>
+                  </div>
+                  <a href="certificate.html#cert-02" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- CERT 03 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="accent-pill">BNSP LICENSED</span>
+                  <span class="mono-tag">2026</span>
+                </div>
+                <h3>Intermediate Computer Network Technician</h3>
+                <p class="card-desc">
+                  Vocational competency certification licensed by the Indonesian National Professional Certification Agency (BNSP), verifying skills in network installation, IP subnetting, router/switch setup, and troubleshooting.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>BNSP Licensed</span>
+                    <span>Network Technician</span>
+                    <span>Routing &amp; Switching</span>
+                  </div>
+                  <a href="certificate.html#cert-03" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- CERT 04 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="accent-pill">INTERNSHIP</span>
+                  <span class="mono-tag">ICT DIVISION</span>
+                </div>
+                <h3>Internship Completion Certificate — PT Sigma Cipta Utama</h3>
+                <p class="card-desc">
+                  Official completion credential for industrial internship in the ICT Division supporting SCADA GSM telemetry systems and HSE documentation.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>PT Sigma Cipta Utama</span>
+                    <span>ICT Division</span>
+                    <span>SCADA GSM</span>
+                  </div>
+                  <a href="certificate.html#cert-04" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+
+              <!-- CERT 05 -->
+              <article class="bento-card spotlight-card project-card">
+                <div class="project-top">
+                  <span class="accent-pill">INTERNSHIP</span>
+                  <span class="mono-tag">SCADA DIVISION</span>
+                </div>
+                <h3>Internship Completion Certificate — PT Mobilkom Telekomindo</h3>
+                <p class="card-desc">
+                  Official completion credential for industrial internship in the SCADA Division covering RTU installation with MDS 04 radio, field troubleshooting, and HSE records.
+                </p>
+                <div class="project-footer">
+                  <div class="project-tech">
+                    <span>PT Mobilkom Telekomindo</span>
+                    <span>SCADA Division</span>
+                    <span>RTU &amp; MDS 04</span>
+                  </div>
+                  <a href="certificate.html#cert-05" class="project-detail-btn">DETAIL <span>&rarr;</span></a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08. Curriculum Vitae -->
+      <section id="cv" class="section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <h2 class="section-title">CURRICULUM VITAE</h2>
+          </div>
+
+          <div class="bento-card spotlight-card cv-card reveal-up">
+            <div class="cv-info">
+              <span class="card-label">08 / RESUME DOCUMENT</span>
+              <h3>Ahmad Huzaefa &mdash; Curriculum Vitae</h3>
+              <p class="card-desc">
+                Complete summary of academic background, industrial SCADA &amp; ICT internships, technical competencies, certifications, and IoT/networking engineering projects.
+              </p>
+            </div>
+            <div class="cv-action">
+              <a
+                href="CV_Ahmad_Huzaefa.pdf"
+                download="CV_Ahmad_Huzaefa.pdf"
+                class="btn-primary magnetic cv-download-btn"
+              >
+                <span>DOWNLOAD CV</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09. Contact -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="contact-box spotlight-card reveal-up">
+            <span class="mono-tag accent"></span>
+            <h2 class="contact-title">LET'S <span class="accent">COLLABORATE.</span></h2>
+            <p class="contact-desc">
+              Open to full-time roles, engineering projects, and technical collaborations in electrical systems, networking, and the Internet of Things (IoT). Let's connect and build smart, reliable, and scalable solutions together.
+            </p>
+
+            <div class="contact-actions social-icon-actions">
+              <!-- Gmail -->
+              <a
+                href="mailto:ahmadhuzaefa2004@gmail.com"
+                class="social-icon-btn magnetic"
+                aria-label="Send Email to ahmadhuzaefa2004@gmail.com"
+                title="Gmail — ahmadhuzaefa2004@gmail.com"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4" d="M3.5 19.5H6.8V11.3L2 7.7V18C2 18.83 2.67 19.5 3.5 19.5Z" />
+                  <path fill="#34A853" d="M17.2 19.5H20.5C21.33 19.5 22 18.83 22 18V7.7L17.2 11.3V19.5Z" />
+                  <path fill="#FBBC05" d="M17.2 6.2V11.3L22 7.7V5.7C22 3.85 19.89 2.79 18.4 3.9L17.2 4.8V6.2Z" />
+                  <path fill="#EA4335" d="M6.8 11.3V6.2L12 10.1L17.2 6.2V11.3L12 15.2L6.8 11.3Z" />
+                  <path fill="#C5221F" d="M2 5.7V7.7L6.8 11.3V6.2L5.6 5.3C4.11 4.19 2 5.25 2 7.1V5.7Z" />
+                </svg>
+              </a>
+
+              <!-- LinkedIn -->
+              <a
+                href="https://www.linkedin.com/in/ahmad-huzaefa"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn magnetic"
+                aria-label="Visit Ahmad Huzaefa on LinkedIn"
+                title="LinkedIn — Ahmad Huzaefa"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="4" fill="#0A66C2" />
+                  <path
+                    fill="#FFFFFF"
+                    d="M7.6 10.1H5.2V18H7.6V10.1ZM6.4 6.2C5.6 6.2 5 6.8 5 7.6C5 8.4 5.6 9 6.4 9C7.2 9 7.8 8.4 7.8 7.6C7.8 6.8 7.2 6.2 6.4 6.2ZM18.8 13.4C18.8 11.1 17.5 9.9 15.6 9.9C14.3 9.9 13.6 10.6 13.3 11.1V10.1H11V18H13.4V14.1C13.4 13.1 13.6 12.1 14.9 12.1C16.2 12.1 16.2 13.3 16.2 14.2V18H18.6V13.4H18.8Z"
+                  />
+                </svg>
+              </a>
+
+              <!-- WhatsApp -->
+              <a
+                href="https://wa.me/6281372430764"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn magnetic"
+                aria-label="Chat via WhatsApp 081372430764"
+                title="WhatsApp — 081372430764"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="#25D366"
+                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"
+                  />
+                  <path
+                    fill="#FFFFFF"
+                    d="M17.47 14.38C17.18 14.23 15.73 13.52 15.46 13.42C15.19 13.32 14.99 13.27 14.8 13.57C14.6 13.86 14.03 14.53 13.86 14.73C13.69 14.93 13.51 14.95 13.22 14.8C12.92 14.65 11.97 14.34 10.84 13.33C9.96 12.55 9.37 11.58 9.2 11.29C9.03 11 9.18 10.84 9.33 10.69C9.46 10.56 9.63 10.35 9.78 10.17C9.93 10 9.98 9.87 10.08 9.68C10.18 9.48 10.13 9.31 10.05 9.16C9.98 9.01 9.39 7.56 9.14 6.97C8.9 6.4 8.66 6.47 8.48 6.46H7.91C7.71 6.46 7.39 6.53 7.12 6.83C6.85 7.12 6.09 7.84 6.09 9.29C6.09 10.74 7.15 12.14 7.3 12.34C7.45 12.54 9.38 15.52 12.34 16.8C13.04 17.1 13.59 17.28 14.02 17.42C14.73 17.64 15.37 17.61 15.88 17.53C16.45 17.44 17.62 16.82 17.87 16.13C18.12 15.44 18.12 14.85 18.04 14.73C17.96 14.6 17.77 14.53 17.47 14.38Z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <span class="mono-tag">&copy; 2026 AH // TELECOMMUNICATIONS ELECTRONICS ENGINEERING PORTFOLIO</span>
+          <span class="mono-tag">ALL SYSTEMS OPERATIONAL</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

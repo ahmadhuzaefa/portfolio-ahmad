@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECTS ARCHIVE // AH TELECOMMUNICATIONS &amp; IOT ENGINEER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700;6..96,800&family=Dancing+Script:wght@400;600&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="projects-page">
+  <!-- Kursor Kustom & Indikator Progres Scroll -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Navigasi Minimalis -->
+  <header class="navbar" id="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="nav-brand">A<span class="accent">H</span></a>
+      <a href="index.html#project" class="back-home-pill">
+        <span>&larr;</span>
+        <span>BACK TO PORTFOLIO</span>
+      </a>
+    </div>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav class="nav-drawer" id="nav-links">
+      <div class="nav-drawer-header">
+        <span class="mono-tag">// PROJECT INDEX</span>
+      </div>
+      <div class="nav-drawer-list">
+        <a href="#prj-01" class="nav-item"><span class="nav-num">01</span> Pathloss MATLAB</a>
+        <a href="#prj-02" class="nav-item"><span class="nav-num">02</span> Antenna 2x1 2.8 GHz</a>
+        <a href="#prj-03" class="nav-item"><span class="nav-num">03</span> Fire Extinguisher</a>
+        <a href="#prj-04" class="nav-item"><span class="nav-num">04</span> Gas Leak MQ-2</a>
+        <a href="#prj-05" class="nav-item"><span class="nav-num">05</span> Trans TV Standard</a>
+        <a href="#prj-06" class="nav-item"><span class="nav-num">06</span> Power Supply PCB</a>
+        <a href="#prj-07" class="nav-item"><span class="nav-num">07</span> Line Tracking Robot</a>
+        <a href="#prj-08" class="nav-item"><span class="nav-num">08</span> IoT Palm Fruit Scale</a>
+        <a href="#prj-09" class="nav-item"><span class="nav-num">09</span> eNodeB Okura Simulation</a>
+        <a href="index.html" class="nav-item nav-cta"><span class="nav-num">&larr;</span> Main Home</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="projects-archive-main">
+    <!-- Header Halaman Khusus Proyek -->
+    <section class="projects-hero-banner">
+      <div class="container">
+        <h1 class="projects-archive-title">DETAILED <span class="accent">PROJECTS.</span></h1>
+        <p class="projects-archive-subtitle">
+          Comprehensive technical documentation covering RF propagation modeling, 2.8 GHz microstrip antenna array optimization, NE555 analog safety circuits, broadcast regulations, IC-based robotics, IoT agricultural telemetry, and eNodeB blankspot simulation.
+        </p>
+
+        <!-- Navigasi Cepat Nomor Proyek -->
+        <div class="project-quick-nav" aria-label="Quick Project Jump">
+          <a href="#prj-01" class="quick-jump-chip">01</a>
+          <a href="#prj-02" class="quick-jump-chip">02</a>
+          <a href="#prj-03" class="quick-jump-chip">03</a>
+          <a href="#prj-04" class="quick-jump-chip">04</a>
+          <a href="#prj-05" class="quick-jump-chip">05</a>
+          <a href="#prj-06" class="quick-jump-chip">06</a>
+          <a href="#prj-07" class="quick-jump-chip">07</a>
+          <a href="#prj-08" class="quick-jump-chip">08</a>
+          <a href="#prj-09" class="quick-jump-chip">09</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daftar Detail Semua 9 Proyek -->
+    <section class="projects-detail-list-section">
+      <div class="container projects-detail-stack">
+
+        <!-- PRJ // 01 — TANPA GAMBAR -->
+        <article id="prj-01" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">RF &amp; SIMULATION</span>
+            </div>
+            <h2>Pathloss Simulation and Modeling in MATLAB GUI</h2>
+          </div>
+
+          <div class="showcase-body no-media">
+            <p class="showcase-desc">
+              This project focuses on developing an interactive Graphical User Interface (GUI) in MATLAB to model and simulate radio frequency (RF) signal propagation attenuation across wireless communication links. The application enables users to configure carrier frequency, transmitter and receiver antenna heights, link distance, and environmental terrain profiles to evaluate signal behavior under standard empirical pathloss models.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Implemented mathematical formulations for Free Space Path Loss (FSPL), Okumura-Hata, and COST-231 propagation models inside a unified MATLAB GUI application.</li>
+              <li>Generated real-time comparative attenuation plots against distance and operating frequency to support wireless link budget estimation and coverage analysis.</li>
+              <li>Provided automated calculation outputs for received signal strength (RSSI) and maximum allowable pathloss thresholds.</li>
+            </ul>
+            <div class="project-tech">
+              <span>MATLAB GUI</span>
+              <span>RF Propagation</span>
+              <span>Okumura-Hata &amp; COST-231</span>
+              <span>Link Budget Analysis</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ // 02 — 2 GAMBAR -->
+        <article id="prj-02" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">ANTENNA &amp; RF ENGINEERING</span>
+            </div>
+            <h2>Antenna Design and Optimization (2x1 Rectangular Array at 2.8 GHz)</h2>
+          </div>
+
+          <div class="showcase-gallery gallery-two">
+            <figure class="showcase-media-frame" data-filename="prj-02-1.jpeg">
+              <img
+                src="prj-02-1.jpeg"
+                alt="2x1 Rectangular Microstrip Antenna Geometry at 2.8 GHz"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+            <figure class="showcase-media-frame" data-filename="prj-02-2.jpeg">
+              <img
+                src="prj-02-2.jpeg"
+                alt="2.8 GHz Antenna Return Loss and Radiation Pattern"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+          </div>
+
+          <div class="showcase-body">
+            <p class="showcase-desc">
+              This project covers the electromagnetic design, simulation, and parametric optimization of a <strong>2x1 rectangular microstrip patch antenna array</strong> operating at a target frequency of <strong>2.8 GHz</strong>. By arranging two rectangular radiating elements fed through a matched power-divider feed network, the design enhances directional gain and radiation efficiency compared to a single-element antenna.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Calculated and tuned the rectangular patch dimensions, inter-element spacing, and quarter-wavelength impedance transformer feedline to resonate accurately at <strong>2.8 GHz</strong>.</li>
+              <li>Optimized return loss (S<sub>11</sub> &lt; -10 dB) and Voltage Standing Wave Ratio (VSWR &lt; 2) across the operating bandwidth to minimize signal reflection.</li>
+              <li>Evaluated far-field radiation patterns, directivity, and gain performance to achieve focused main-lobe radiation.</li>
+            </ul>
+            <div class="project-tech">
+              <span>2x1 Rectangular Antenna</span>
+              <span>2.8 GHz Frequency</span>
+              <span>RF Simulation</span>
+              <span>Impedance Matching</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ // 03 — 2 GAMBAR -->
+        <article id="prj-03" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">ANALOG ELECTRONICS</span>
+            </div>
+            <h2>Fire Extinguisher Prototype Using IC NE555</h2>
+          </div>
+
+          <div class="showcase-gallery gallery-two">
+            <figure class="showcase-media-frame" data-filename="prj-03-1.jpeg">
+              <img
+                src="prj-03-1.jpeg"
+                alt="IC NE555 Fire Extinguisher Circuit and Flame Sensor"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+            <figure class="showcase-media-frame" data-filename="prj-03-2.jpeg">
+              <img
+                src="prj-03-2.jpeg"
+                alt="Fire Extinguisher Hardware Prototype with Buzzer Indicator"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+          </div>
+
+          <div class="showcase-body">
+            <p class="showcase-desc">
+              Designed and constructed an automated fire detection and extinguisher prototype built around an analog <strong>IC NE555</strong> timer circuit, an infrared <strong>flame sensor</strong>, and a <strong>buzzer</strong> as an audible warning indicator. Upon detecting optical radiation from an open flame, the flame sensor triggers the IC NE555 circuit to activate the extinguisher response while simultaneously sounding the buzzer alarm without requiring a programmable microcontroller.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Configured the <strong>IC NE555</strong> timer stage to process trigger pulses from the <strong>flame sensor</strong> and sustain reliable output activation during fire events.</li>
+              <li>Integrated a high-decibel <strong>buzzer</strong> indicator to provide immediate audible hazard alerts alongside the fire suppression actuation mechanism.</li>
+              <li>Validated flame detection sensitivity, trigger stability, and response speed against open fire sources in laboratory tests.</li>
+            </ul>
+            <div class="project-tech">
+              <span>IC NE555</span>
+              <span>Flame Sensor</span>
+              <span>Buzzer Indicator</span>
+              <span>Analog Control</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ // 04 — 2 GAMBAR -->
+        <article id="prj-04" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">SAFETY &amp; SENSOR SYSTEM</span>
+            </div>
+            <h2>Gas Leak Detector</h2>
+          </div>
+
+          <div class="showcase-gallery gallery-two">
+            <figure class="showcase-media-frame" data-filename="prj-04-1.jpeg">
+              <img
+                src="prj-04-1.jpeg"
+                alt="Gas Leak Detector Hardware with MQ-2 Sensor"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+            <figure class="showcase-media-frame" data-filename="prj-04-2.jpeg">
+              <img
+                src="prj-04-2.jpeg"
+                alt="MQ-2 Gas Leak Detector Threshold Testing"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+          </div>
+
+          <div class="showcase-body">
+            <p class="showcase-desc">
+              Developed an early-warning gas leak detection system utilizing the <strong>MQ-2 gas sensor</strong> to continuously monitor surrounding air for hazardous concentrations of LPG, propane, methane, and combustible smoke. Analog resistance changes produced by the MQ-2 sensing element are converted into voltage signals and evaluated against a safety threshold to trigger immediate alerts.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Integrated the <strong>MQ-2 sensor</strong> module with a calibrated threshold detection stage to distinguish dangerous gas leaks from normal ambient air.</li>
+              <li>Equipped with audio-visual alarm indicators to warn occupants immediately when gas concentration exceeds safe limits.</li>
+              <li>Tested detection sensitivity, alarm trigger repeatability, and sensor recovery time under controlled gas leak simulations.</li>
+            </ul>
+            <div class="project-tech">
+              <span>MQ-2 Gas Sensor</span>
+              <span>Signal Conditioning</span>
+              <span>Leakage Alarm</span>
+              <span>Safety Electronics</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ // 05 — 2 GAMBAR -->
+        <article id="prj-05" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">BROADCAST &amp; REGULATION</span>
+            </div>
+            <h2>Telecommunication Standard and Regulations Project at Trans TV</h2>
+          </div>
+
+          <div class="showcase-gallery gallery-two">
+            <figure class="showcase-media-frame" data-filename="prj-05-1.jpeg">
+              <img
+                src="prj-05-1.jpeg"
+                alt="Industry Study Visit at Trans TV Broadcast Facility"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+            <figure class="showcase-media-frame" data-filename="prj-05-2.jpeg">
+              <img
+                src="prj-05-2.jpeg"
+                alt="Broadcast Antenna Coverage Distance and Regulation Study"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+          </div>
+
+          <div class="showcase-body">
+            <p class="showcase-desc">
+              Conducted an <strong>industrial study visit to Trans TV</strong> to gain practical insights into how national telecommunication regulations are enforced in television broadcasting operations and to examine <strong>how far the broadcast antenna signal covers</strong> its designated service area. The study explored frequency licensing rules, transmitter power limits, and the physical propagation reach of terrestrial broadcast antennas.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Learned directly from broadcast engineering practitioners about national spectrum allocation regulations, licensing requirements, and technical standards governing television transmission.</li>
+              <li>Investigated <strong>broadcast antenna coverage distance</strong>, including how antenna height, gain, radiation pattern, and Effective Radiated Power (ERP) determine the signal reach across surrounding regions.</li>
+              <li>Observed transmission monitoring equipment and signal quality compliance practices used to maintain interference-free broadcasting within authorized coverage zones.</li>
+            </ul>
+            <div class="project-tech">
+              <span>Broadcast Regulation</span>
+              <span>Antenna Coverage Range</span>
+              <span>Industry Study Visit</span>
+              <span>Trans TV</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ // 06 — 1 GAMBAR -->
+        <article id="prj-06" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">HARDWARE FABRICATION</span>
+            </div>
+            <h2>Power Supply Circuit Design and Fabrication</h2>
+          </div>
+
+          <div class="showcase-gallery gallery-one">
+            <figure class="showcase-media-frame" data-filename="prj-06-1.jpeg">
+              <img
+                src="prj-06-1.jpeg"
+                alt="Fabricated Regulated DC Power Supply PCB"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+          </div>
+
+          <div class="showcase-body">
+            <p class="showcase-desc">
+              Executed the end-to-end hardware development of a linear regulated DC power supply unit, spanning schematic capture, single-layer PCB routing, chemical etching, component soldering, and load regulation testing. The unit converts AC mains input through a step-down transformer, full-wave bridge rectifier, capacitive ripple filter, and linear voltage regulator stage.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Minimized output ripple voltage using calculated electrolytic smoothing capacitors and high-frequency ceramic decoupling stages.</li>
+              <li>Equipped with thermal heat-sink management and short-circuit protection to maintain stable DC rails under varying load currents.</li>
+              <li>Verified voltage accuracy and ripple factor using a digital oscilloscope and benchtop multimeter.</li>
+            </ul>
+            <div class="project-tech">
+              <span>PCB Layout &amp; Etching</span>
+              <span>AC-DC Rectification</span>
+              <span>Voltage Regulation</span>
+              <span>Hardware Fabrication</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ // 07 — 1 GAMBAR -->
+        <article id="prj-07" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">ROBOTICS &amp; CONTROL</span>
+            </div>
+            <h2>Line Tracking Robot</h2>
+          </div>
+
+          <div class="showcase-gallery gallery-one">
+            <figure class="showcase-media-frame" data-filename="prj-07-1.jpeg">
+              <img
+                src="prj-07-1.jpeg"
+                alt="Autonomous Line Tracking Robot with IC and LDR Sensors"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+          </div>
+
+          <div class="showcase-body">
+            <p class="showcase-desc">
+              Built an autonomous <strong>line tracking robot</strong> designed using an <strong>integrated circuit (IC)</strong> control architecture and <strong>Light Dependent Resistor (LDR) sensors</strong> as its primary sensing and decision-making elements. The LDR sensors continuously detect light-intensity contrast between the dark guide line and the surrounding surface, feeding analog voltage variations into the IC stage to steer the drive motors along the track without a programmable microcontroller.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Utilized <strong>LDR sensors</strong> paired with high-brightness LEDs to accurately sense reflected light differences between the track path and background floor.</li>
+              <li>Implemented an <strong>IC-based signal processing and motor control circuit</strong> to convert LDR resistance changes into independent left and right wheel actuation.</li>
+              <li>Calibrated sensor sensitivity thresholds and mechanical alignment to ensure responsive tracking across straight segments and curves.</li>
+            </ul>
+            <div class="project-tech">
+              <span>IC Control Circuit</span>
+              <span>LDR Sensor</span>
+              <span>Analog Robotics</span>
+              <span>Line Follower</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ // 08 — 2 GAMBAR -->
+        <article id="prj-08" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">AGRI-TECH IOT</span>
+            </div>
+            <h2>Internet of Things (IoT) Based Oil Palm Fruit Mass Measurement Tool</h2>
+          </div>
+
+          <div class="showcase-gallery gallery-two">
+            <figure class="showcase-media-frame" data-filename="prj-08-1.jpeg">
+              <img
+                src="prj-08-1.jpeg"
+                alt="IoT Oil Palm Fruit Weighing Tool with 300 kg Load Cell"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+            <figure class="showcase-media-frame" data-filename="prj-08-2.jpeg">
+              <img
+                src="prj-08-2.jpeg"
+                alt="Google Apps Script Logging and MIT App Inventor Interface"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+          </div>
+
+          <div class="showcase-body">
+            <p class="showcase-desc">
+              Engineered an IoT-based digital weighing system specifically designed for measuring oil palm Fresh Fruit Bunch (FFB) mass in plantation collection points. The hardware integrates an ESP32 microcontroller with a <strong>300 kg load cell</strong> and HX711 amplifier module, transmitting real-time harvest weight records automatically to cloud spreadsheets using <strong>Google Apps Script</strong> and displaying live telemetry on a custom Android mobile application built with <strong>MIT App Inventor</strong>.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Calibrated a heavy-duty <strong>300 kg load cell</strong> interfaced with the HX711 24-bit ADC module to achieve accurate agricultural mass measurements.</li>
+              <li>Developed a <strong>Google Apps Script</strong> web service endpoint to automatically receive, timestamp, and store weighing transactions into Google Sheets.</li>
+              <li>Built a user-friendly Android companion application in <strong>MIT App Inventor</strong> for wireless weight monitoring and harvest data verification.</li>
+            </ul>
+            <div class="project-tech">
+              <span>300 kg Load Cell</span>
+              <span>ESP32 &amp; HX711</span>
+              <span>Google Apps Script</span>
+              <span>MIT App Inventor</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ // 09 — 2 GAMBAR -->
+        <article id="prj-09" class="bento-card spotlight-card project-showcase-card reveal-up">
+          <div class="showcase-header">
+            <div class="showcase-meta">
+              <span class="accent-pill">OPTICAL &amp; TELECOM NETWORK</span>
+            </div>
+            <h2>Design of New eNodeB Fiber Optic Transport to Overcome Blankspot on Okura Village, Riau</h2>
+          </div>
+
+          <div class="showcase-gallery gallery-two">
+            <figure class="showcase-media-frame" data-filename="prj-09-1.jpeg">
+              <img
+                src="prj-09-1.jpeg"
+                alt="Okura Village Blankspot Coverage and New eNodeB Simulation"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+            <figure class="showcase-media-frame" data-filename="prj-09-2.jpeg">
+              <img
+                src="prj-09-2.jpeg"
+                alt="Fiber Optic Transport Route and Optical Power Link Budget"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-missing')"
+              />
+            </figure>
+          </div>
+
+          <div class="showcase-body">
+            <p class="showcase-desc">
+              Conducted a network planning and <strong>simulation study for installing a new 4G LTE eNodeB</strong> base station supported by a fiber optic transport backhaul to eliminate cellular signal <strong>blankspots in Okura Village, Riau</strong>. The project combines RF coverage simulation of the proposed eNodeB site across unserved residential zones with optical fiber route and link power budget engineering.
+            </p>
+            <ul class="showcase-highlights">
+              <li>Simulated RF signal propagation and received signal level (RSRP) for the proposed <strong>new eNodeB installation in Okura Village</strong> to confirm complete blankspot coverage elimination.</li>
+              <li>Designed the physical single-mode fiber optic transport route linking the simulated eNodeB site to the nearest aggregation node.</li>
+              <li>Calculated total optical link power budget, fiber attenuation per kilometer, splice losses, and receiver sensitivity margins to ensure carrier-grade backhaul reliability.</li>
+            </ul>
+            <div class="project-tech">
+              <span>eNodeB Simulation</span>
+              <span>Blankspot Coverage</span>
+              <span>Fiber Optic Transport</span>
+              <span>Okura Village, Riau</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span class="mono-tag">&copy; 2026 AH // TELECOMMUNICATIONS &amp; IOT ENGINEERING ARCHIVE</span>
+        <a href="index.html#project" class="mono-tag accent" style="text-decoration: none;">&larr; RETURN TO MAIN PORTFOLIO</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Lightbox Preview Gambar -->
+  <div class="image-lightbox" id="image-lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Image Preview">&times;</button>
+    <img id="lightbox-img" src="" alt="Project Preview" />
+    <p id="lightbox-caption" class="mono-tag"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
